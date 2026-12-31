@@ -35,3 +35,9 @@ python src/GLOW.py  --llm_model  qwen3:8b --dataset_name biokg --runs 3 --glow-v
 - <p>llm_model choices=[gpt-4o-mini,deepseek-chat,deepseek-r1,granite3.3,gemini-1.5-flash,llama3.2:3b,qwen3:8b,phi4-mini]</p>
 - <p>dataset_name choices=[biokg,linkedIMDB,yago4-person,yago4-creativwork,crunchbase,arxiv2023,ogbnArxiv,ogbnProduct]</p>
 - <p>glow-v choices=[L,GCR,GN,G,N,LLM,All]</p>
+
+## License
+
+Copyright 2026 Concordia Data Systems (CoDS) Lab, Concordia University, and the authors. Licensed under the [Apache License 2.0](LICENSE).
+
+Third-party code keeps its original license, including the GCR baseline in `baselines/GCR`.
